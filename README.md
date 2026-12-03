@@ -358,6 +358,16 @@ sudo install "$WORK/drivers/gpu/drm/nouveau/nouveau.ko" \
 sudo depmod $(uname -r)
 ```
 
+## Debian package
+
+For Debian trixie (kernel 6.12), [tenzap](https://github.com/tenzap)
+maintains `nouveau-patched-dkms`. It takes the nouveau sources from the
+matching kernel tarball and applies patches 0001 to 0005 at DKMS build
+time, so the patched driver survives kernel point updates within 6.12.
+Package repository:
+<https://deb.debusine.debian.net/debian/r-bastif-nouveau-patched/>
+(see [#1](https://github.com/hibbes/nouveau-nvac-patches/issues/1)).
+
 ## Local integration on the reference host
 
 A `kernel-install` plugin at
